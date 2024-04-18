@@ -13,9 +13,29 @@ This project is first concerned, as any public library should be, with the outco
 
 That being said, providing a pleasing, robust, and, most importantly, inspiring technology product to the patron is one of the goals of this project.
 
+This project also hopes to serve as 'documentation' for what building a robust technology stack for a public library system looks like. Even if the specific solutions aren't used, employees of a public library system may find it useful to look at the structure of the project.
+
 ## Getting started
 This project has the following hypothetical scenario in mind:
 
 A island in the middle of the ocean pops into existence with exactly all of the resources necessary to make people from all over the world want to move there. Pretty soon, the elected government of this island decides the island requires a public library system. You have been designated the Director of Technology for this library system, and now must outfit each branch of the library system with all of the technology expected of a modern library system.
 
-Of course, this project doesn't need to be implemented in the same way. You may find that 
+Of course, this project doesn't need to be implemented as a giant monolithic beast for an entire system. You may find that there's a portion of this project that you'd like to implement by itself. I hope to make the project as modular as possible while still being 'monolithically' implementable.
+
+The project does, however, revolve around a configuration management scheme that currently uses [Ansible](https://docs.ansible.com/).
+
+For step-by-step 'monolithic' implementation, take a look at the links in order below:
+
+0. The role of an IT Services Department
+1. Creating the configuration management server
+2. Getting networking up and running
+3. Creating an employee directory
+4. Setting up position control
+5. Populating position control
+6. Creating hardware requirements
+7. Creating software requirements
+8. Creating a hardware inventory
+9. Procuring and installing hardware
+10. Configuring and documenting hardware
+11. Configuring and documenting software
+12. Monitoring and reporting
