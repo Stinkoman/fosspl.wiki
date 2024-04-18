@@ -17,6 +17,9 @@ That being said, providing a pleasing, robust, and, most importantly, inspiring 
 
 This project also hopes to serve as 'documentation' for what building a robust technology stack for a public library system looks like. Even if the specific solutions aren't used, employees of a public library system may find it useful to look at the structure of the project.
 
+## Ethos
+This project exists to help apply the principles put forward by the [ALA's Library Bill of Rights](https://www.ala.org/advocacy/intfreedom/librarybill). The project will also keep all information pertaining to it and it's implementation open and transparent. I strongly believe that a public library system has a responsibility to keep all aspects of its operation completely transparent to all interested parties. This is another reason why open-source software is a great complement to the technology stack of a public library system.
+
 ## Getting started
 This project has the following hypothetical scenario in mind:
 
