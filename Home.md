@@ -1,3 +1,5 @@
+# fosspl - Building an open-source public library technology stack from scratch
+
 fosspl (pronounced fahs-pee-ell, rhyming with gloss-bee-smell) is an attempt to take the entire technological service requirements of a municipal public library system (in this case, modeling the service requirements of the [Charleston County Public Library System](https://ccpl.org), a library system with 18 branches which serves the county of Charleston, South Carolina.
 
 **tl;dr -** _Public libraries could benefit in a lot of ways from using open-source software - from back-of-the-house operations to some patron-facing technology interactions, open-source software can broaden a patron's technology horizons while providing a lower-cost option for the library systems themselves. The open-source community also benefits from having public library systems introduce patrons to open-source software in a well-structured way, which can spur development of these projects by possibly introducing and educating contributors. _
